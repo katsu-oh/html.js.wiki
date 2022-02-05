@@ -1,3 +1,9 @@
+## import
+
+```javascript
+port {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.0.0/html.js"
+```
+
 ## HTML(\[*target*\])
 
 ## HTML.prototype.$*\<TAG-NAME\>*
