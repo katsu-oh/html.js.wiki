@@ -1,3 +1,4 @@
+# - Programmer's Reference -
 ## import
 ```javascript
 import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.0.0/html.js"
@@ -17,13 +18,13 @@ HTML()
 >**Function list:**  
 $A, $ABBR, $ACRONYM, $ADDRESS, $APPLET, $AREA, $ARTICLE, $ASIDE, $AUDIO, $B, $BASE, $BASEFONT, $BDI, $BDO, $BIG, $BLOCKQUOTE, $BODY, $BR, $BUTTON, $CANVAS, $CAPTION, $CENTER, $CITE, $CODE, $COL, $COLGROUP, $COMMAND, $DATA, $DATALIST, $DD, $DEL, $DETAILS, $DFN, $DIR, $DIV, $DL, $DT, $EM, $EMBED, $FIELDSET, $FIGCAPTION, $FIGURE, $FONT, $FOOTER, $FORM, $FRAME, $FRAMESET, $H1, $H2, $H3, $H4, $H5, $H6, $HEAD, $HEADER, $HGROUP, $HR, $HTML, $I, $IFRAME, $IMG, $INPUT, $INS, $ISINDEX, $KBD, $KEYGEN, $LABEL, $LEGEND, $LI, $LINK, $LISTING, $MAIN, $MAP, $MARK, $MARQUEE, $MENU, $MENUITEM, $META, $METER, $NAV, $NOBR, $NOEMBED, $NOFRAMES, $NOSCRIPT, $OBJECT, $OL, $OPTGROUP, $OPTION, $OUTPUT, $P, $PARAM, $PICTURE, $PLAINTEXT, $PRE, $PROGRESS, $Q, $RB, $RP, $RT, $RTC, $RUBY, $S, $SAMP, $SCRIPT, $SECTION, $SELECT, $SMALL, $SOURCE, $SPACER, $SPAN, $STRIKE, $STRONG, $STYLE, $SUB, $SUMMARY, $SUP, $TABLE, $TBODY, $TD, $TEMPLATE, $TEXTAREA, $TFOOT, $TH, $THEAD, $TIME, $TITLE, $TR, $TRACK, $TT, $U, $UL, $VAR, $VIDEO, $WBR, $XMP
 ```javascript
-HTML`target-element-id`.$DIV;
+HTML`target-element-id`.$DIV.$;
 ```
 
 ## HTML.prototype.$
 ```javascript
 HTML`target-element-id`.$SPAN.$;
-HTML(document.body).$BR.$;
+HTML(spanElement1).$BR.$;
 ```
 
 ## HTML.prototype.*\<attribute-name\>*(*value*)
@@ -90,6 +91,7 @@ HTML'target-id'.$SPAN.T`text`.$.publish(true);
 ## HTML.prototype.toString()
 ```javascript
 HTML().$SPAN.T`text`.$.toString();
+alert(HTML().$SPAN.T`text`.$);
 ```
 
 ## E(*id*)
