@@ -1,10 +1,15 @@
 # - Programmer's Reference -
 ## import
+<details><summary>details...</summary>
+
 ```javascript
 import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.0.0/html.js"
 ```
+</details>
 
 ## HTML(\[*target*\])
+<details><summary>details...</summary>
+
 ```javascript
 new HTML(targetElement)
 new HTML`target-element-id`
@@ -21,21 +26,30 @@ HTML()
 
 ### <u>Return value</u>
 A new instance of *HTML* object.
+</details>
 
 ## HTML.prototype.$*\<TAG-NAME\>*
+<details><summary>details...</summary>
+
 >**Function list:**  
 $A, $ABBR, $ACRONYM, $ADDRESS, $APPLET, $AREA, $ARTICLE, $ASIDE, $AUDIO, $B, $BASE, $BASEFONT, $BDI, $BDO, $BIG, $BLOCKQUOTE, $BODY, $BR, $BUTTON, $CANVAS, $CAPTION, $CENTER, $CITE, $CODE, $COL, $COLGROUP, $COMMAND, $DATA, $DATALIST, $DD, $DEL, $DETAILS, $DFN, $DIR, $DIV, $DL, $DT, $EM, $EMBED, $FIELDSET, $FIGCAPTION, $FIGURE, $FONT, $FOOTER, $FORM, $FRAME, $FRAMESET, $H1, $H2, $H3, $H4, $H5, $H6, $HEAD, $HEADER, $HGROUP, $HR, $HTML, $I, $IFRAME, $IMG, $INPUT, $INS, $ISINDEX, $KBD, $KEYGEN, $LABEL, $LEGEND, $LI, $LINK, $LISTING, $MAIN, $MAP, $MARK, $MARQUEE, $MENU, $MENUITEM, $META, $METER, $NAV, $NOBR, $NOEMBED, $NOFRAMES, $NOSCRIPT, $OBJECT, $OL, $OPTGROUP, $OPTION, $OUTPUT, $P, $PARAM, $PICTURE, $PLAINTEXT, $PRE, $PROGRESS, $Q, $RB, $RP, $RT, $RTC, $RUBY, $S, $SAMP, $SCRIPT, $SECTION, $SELECT, $SMALL, $SOURCE, $SPACER, $SPAN, $STRIKE, $STRONG, $STYLE, $SUB, $SUMMARY, $SUP, $TABLE, $TBODY, $TD, $TEMPLATE, $TEXTAREA, $TFOOT, $TH, $THEAD, $TIME, $TITLE, $TR, $TRACK, $TT, $U, $UL, $VAR, $VIDEO, $WBR, $XMP
 ```javascript
 HTML`target-element-id`.$DIV.$;
 ```
+</details>
 
 ## HTML.prototype.$
+<details><summary>details...</summary>
+
 ```javascript
 HTML`target-element-id`.$SPAN.$;
 HTML(spanElement1).$BR.$;
 ```
+</details>
 
 ## HTML.prototype.*\<attribute-name\>*(*value*)
+<details><summary>details...</summary>
+
 >**Function list:**  
 abbr, accept, acceptCharset, accesskey, action, align, alink, allow, allowfullscreen, alt, archive, as, async, autocapitalize, autocomplete, autofocus, autoplay, axis, Background, bgcolor, Border, cellpadding, cellspacing, char, charoff, charset, checked, cite, class, classid, Clear, code, codebase, codetype, Color, cols, colspan, compact, content, contenteditable, controls, coords, crossorigin, data, datetime, declare, decoding, default, defer, dir, dirname, disabled, download, draggable, enctype, enterkeyhint, face, for, form, formaction, formenctype, formmethod, formnovalidate, formtarget, frame, frameborder, headers, Height, hidden, high, href, hreflang, hspace, httpEquiv, id, imagesizes, imagesrcset, inputmode, integrity, is, ismap, itemid, itemprop, itemref, itemscope, itemtype, kind, label, lang, language, link, list, loading, longdesc, loop, low, marginheight, marginwidth, max, maxlength, media, method, min, minlength, multiple, muted, name, nohref, nomodule, nonce, noresize, noshade, novalidate, nowrap, object, open, optimum, pattern, ping, placeholder, playsinline, poster, preload, profile, prompt, readonly, referrerpolicy, rel, required, rev, reversed, rows, rowspan, rules, sandbox, scheme, scope, scrolling, selected, shape, size, sizes, slot, span, spellcheck, src, srcdoc, srclang, srcset, standby, start, step, style, summary, tabindex, target, text, title, translate, type, usemap, valign, value, valuetype, version, vlink, vspace, Width, wrap  
 *\*1. 'Background', 'Border', 'Clear', 'Color', 'Height' and 'Width' attributes are upper camel case, because styles with the same names exist.*  
@@ -45,16 +59,22 @@ abbr, accept, acceptCharset, accesskey, action, align, alink, allow, allowfullsc
 HTML(divElement).$A.href(url).$;
 HTML(divElement).$A.href`http://www.example.com/`.$;
 ```
+</details>
 
 ## HTML.prototype.data_(*name*, *value*)
+<details><summary>details...</summary>
+
 ```javascript
 HTML(document.body).$DIV.data_(name, value).$;
 HTML(document.body).$DIV.data_(name)(value).$;
 HTML(document.body).$DIV.data_`var1`(value).$;
 HTML(document.body).$DIV.data_`var1``value1`.$;
 ```
+</details>
 
 ## HTML.prototype.*\<style-name\>*(*value*)
+<details><summary>details...</summary>
+
 >**Function list:**  
 azimuth, background, backgroundAttachment, backgroundColor, backgroundImage, backgroundPosition, backgroundRepeat, border, borderBottom, borderBottomColor, borderBottomStyle, borderBottomWidth, borderCollapse, borderColor, borderLeft, borderLeftColor, borderLeftStyle, borderLeftWidth, borderRight, borderRightColor, borderRightStyle, borderRightWidth, borderSpacing, borderStyle, borderTop, borderTopColor, borderTopStyle, borderTopWidth, borderWidth, bottom, captionSide, clear, clip, color, Content, counterIncrement, counterReset, cue, cueAfter, cueBefore, cursor, direction, display, elevation, emptyCells, float, font, fontFamily, fontSize, fontStyle, fontVariant, fontWeight, height, left, letterSpacing, lineHeight, listStyle, listStyleImage, listStylePosition, listStyleType, margin, marginBottom, marginLeft, marginRight, marginTop, maxHeight, maxWidth, minHeight, minWidth, orphans, outline, outlineColor, outlineStyle, outlineWidth, overflow, padding, paddingBottom, paddingLeft, paddingRight, paddingTop, pageBreakAfter, pageBreakBefore, pageBreakInside, pause, pauseAfter, pauseBefore, pitch, pitchRange, playDuring, position, quotes, richness, right, speak, speakHeader, speakNumeral, speakPunctuation, speechRate, stress, tableLayout, textAlign, textDecoration, textIndent, textTransform, top, unicodeBidi, verticalAlign, visibility, voiceFamily, volume, whiteSpace, widows, width, wordSpacing, zIndex  
 *\*1. 'Content' style is upper camel case, because an attribute with the same name exists.*  
@@ -63,46 +83,68 @@ azimuth, background, backgroundAttachment, backgroundColor, backgroundImage, bac
 HTML'div-1'.$SPAN.color('red').$;
 HTML'div-1'.$SPAN.color`red`.$;
 ```
+</details>
 
 ## HTML.prototype.on.*\<event-type\>*(*listener*, \[*options*\])
+<details><summary>details...</summary>
+
 >**Function list:**  
 on.abort,  on.afterprint,  on.afterscriptexecute,  on.animationcancel,  on.animationend,  on.animationiteration,  on.animationstart,  on.appinstalled,  on.auxclick,  on.beforeinput,  on.beforeprint,  on.beforescriptexecute,  on.beforeunload,  on.blur,  on.cancel,  on.canplay,  on.canplaythrough,  on.change,  on.click,  on.close,  on.compositionend,  on.compositionstart,  on.compositionupdate,  on.contextmenu,  on.copy,  on.cuechange,  on.cut,  on.dblclick,  on.devicemotion,  on.deviceorientation,  on.DOMActivate,  on.DOMContentLoaded,  on.DOMMouseScroll,  on.drag,  on.dragend,  on.dragenter,  on.dragleave,  on.dragover,  on.dragstart,  on.drop,  on.durationchange,  on.emptied,  on.ended,  on.enterpictureinpicture,  on.error,  on.focus,  on.focusin,  on.focusout,  on.formdata,  on.fullscreenchange,  on.fullscreenerror,  on.gamepadconnected,  on.gamepaddisconnected,  on.gotpointercapture,  on.hashchange,  on.input,  on.invalid,  on.keydown,  on.keypress,  on.keyup,  on.languagechange,  on.leavepictureinpicture,  on.load,  on.loadeddata,  on.loadedmetadata,  on.loadstart,  on.lostpointercapture,  on.message,  on.messageerror,  on.mousedown,  on.mouseenter,  on.mouseleave,  on.mousemove,  on.mouseout,  on.mouseover,  on.mouseup,  on.mousewheel,  on.offline,  on.online,  on.orientationchange,  on.overflow,  on.pagehide,  on.pageshow,  on.paste,  on.pause,  on.play,  on.playing,  on.pointercancel,  on.pointerdown,  on.pointerenter,  on.pointerleave,  on.pointerlockchange,  on.pointerlockerror,  on.pointermove,  on.pointerout,  on.pointerover,  on.pointerup,  on.popstate,  on.progress,  on.ratechange,  on.readystatechange,  on.rejectionhandled,  on.reset,  on.resize,  on.scroll,  on.search,  on.seeked,  on.seeking,  on.select,  on.selectionchange,  on.selectstart,  on.show,  on.slotchange,  on.stalled,  on.storage,  on.submit,  on.suspend,  on.timeupdate,  on.toggle,  on.touchcancel,  on.touchend,  on.touchmove,  on.touchstart,  on.transitioncancel,  on.transitionend,  on.transitionrun,  on.transitionstart,  on.underflow,  on.unhandledrejection,  on.unload,  on.visibilitychange,  on.volumechange,  on.waiting,  on.webglcontextcreationerror,  on.webglcontextlost,  on.webglcontextrestored,  on.wheel
 ```javascript
 HTML'sectionA'.$DIV.on.click(handler).$;
 HTML'sectionA'.$DIV.on.click(handler, false).$;
 ```
+</details>
 
 ## HTML.prototype.on.publish(*listener*, \[*options*\])
+<details><summary>details...</summary>
+
 ```javascript
 HTML'sectionA'.$DIV.on.publish(handler).$;
 HTML'sectionA'.$DIV.on.publish(handler, false).$;
 ```
+</details>
 
 ## HTML.prototype.T(*text*)
+<details><summary>details...</summary>
+
 ```javascript
 HTML(container).$SPAN.color`red`.T(message).$;
 HTML(container).$SPAN.color`red`.T`This is a red message.`.$;
 ```
+</details>
 
 ## HTML.prototype.HTML(*html*)
+<details><summary>details...</summary>
+
 ```javascript
 HTML(container).$DIV.HTML`&nbsp;`.$;
 HTML(container).$DIV.HTML(HTML().$SPAN.T`text`.$).$;
 ```
+</details>
 
 ## HTML.prototype.publish(\[*removeTarget*\])
+<details><summary>details...</summary>
+
 ```javascript
 HTML'target-id'.$SPAN.T`text`.$.publish();
 HTML'target-id'.$SPAN.T`text`.$.publish(true);
 ```
+</details>
 
 ## HTML.prototype.toString()
+<details><summary>details...</summary>
+
 ```javascript
 const html = HTML().$SPAN.T`text`.$.toString();
 alert(HTML().$SPAN.T`text`.$);
 ```
+</details>
 
 ## E(*id*)
+<details><summary>details...</summary>
+
 ```javascript
 E`div-target`.style.visibility = "hidden";
 ```
+</details>
