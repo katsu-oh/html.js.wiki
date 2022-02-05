@@ -70,7 +70,7 @@ If an attribute with *\<attribute-name\>* does not exist in the current element 
 ### <u>Parameters</u>
 <dl>
   <dt>value</dt>
-  <dd>The new value set to the <i>&lt;attribute-name&gt;</i> with the specified name of the current element of this <i>HTML</i>.</dd>
+  <dd>The new value set to the attribute with <i>&lt;attribute-name&gt;</i> of the current element of this <i>HTML</i>.</dd>
 </dl>
 
 ### <u>Return value</u>
