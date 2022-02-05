@@ -13,6 +13,14 @@ HTML(targetElement)
 HTML`target-element-id`
 HTML()
 ```
+### <u>Parameters</u>
+<dl>
+  <dt>target</dt>
+  <dd>The target element or the ID of the target element to publish. If <i>target</i> is undefined, <i>publish()</i> must not be called.</dd>
+</dl>
+
+### <u>Return value</u>
+A new instance of *HTML* object.
 
 ## HTML.prototype.$*\<TAG-NAME\>*
 >**Function list:**  
@@ -90,7 +98,7 @@ HTML'target-id'.$SPAN.T`text`.$.publish(true);
 
 ## HTML.prototype.toString()
 ```javascript
-HTML().$SPAN.T`text`.$.toString();
+const html = HTML().$SPAN.T`text`.$.toString();
 alert(HTML().$SPAN.T`text`.$);
 ```
 
