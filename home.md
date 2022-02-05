@@ -18,6 +18,7 @@ HTML(targetElement)
 HTML`target-element-id`
 HTML()
 ```
+An instance of *HTML* object and a template element are created. And the template element is set as the current element of the instance of *HTML* object.
 ### <u>Parameters</u>
 <dl>
   <dt>target</dt>
@@ -25,7 +26,7 @@ HTML()
 </dl>
 
 ### <u>Return value</u>
-A new instance of *HTML* object.
+A created instance of *HTML* object.
 </details>
 
 ## HTML.prototype.$*\<TAG-NAME\>*
@@ -36,6 +37,9 @@ $A, $ABBR, $ACRONYM, $ADDRESS, $APPLET, $AREA, $ARTICLE, $ASIDE, $AUDIO, $B, $BA
 ```javascript
 HTML`target-element-id`.$DIV.$;
 ```
+An element with \<*TAG-NAME*\> is created and appended to the end of the children of the current element of this *HTML*. The created element is set as the current element of this *HTML*. 
+### <u>Return value</u>
+This *HTML*.
 </details>
 
 ## HTML.prototype.$
@@ -45,6 +49,9 @@ HTML`target-element-id`.$DIV.$;
 HTML`target-element-id`.$SPAN.$;
 HTML(spanElement1).$BR.$;
 ```
+The parent of the current element of this *HTML* is set as the current element of this *HTML*. 
+### <u>Return value</u>
+This *HTML*.
 </details>
 
 ## HTML.prototype.*\<attribute-name\>*(*value*)
@@ -59,6 +66,15 @@ abbr, accept, acceptCharset, accesskey, action, align, alink, allow, allowfullsc
 HTML(divElement).$A.href(url).$;
 HTML(divElement).$A.href`http://www.example.com/`.$;
 ```
+If an attribute with *\<attribute-name\>* does not exist in the current element of this *HTML*, an attribute with *\<attribute-name\>* is created. And, the specified value is set to the attribute with *\<attribute-name\>* of the current element of this *HTML*.
+### <u>Parameters</u>
+<dl>
+  <dt>value</dt>
+  <dd>The new value set to the <i>&lt;attribute-name&gt;</i> with the specified name of the current element of this <i>HTML</i>.</dd>
+</dl>
+
+### <u>Return value</u>
+This *HTML*.
 </details>
 
 ## HTML.prototype.data_(*name*, *value*)
