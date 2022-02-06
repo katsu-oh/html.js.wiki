@@ -5,6 +5,7 @@
 ```javascript
 import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.0.0/html.js"
 ```
+*import* must be calld before *HTML* or *E* is called.
 </details>
 
 ## HTML(\[*target*\])
@@ -18,7 +19,7 @@ HTML(targetElement)
 HTML`target-element-id`
 HTML()
 ```
-An instance of *HTML* object and a template element are created. And the template element is set as the current element of the instance of *HTML* object.
+An instance of *HTML* object with a template element as the root element is created. The template element is set as the current element of the *HTML* at first.
 ### <u>Parameters</u>
 <dl>
   <dt>target</dt>
@@ -37,7 +38,7 @@ $A, $ABBR, $ACRONYM, $ADDRESS, $APPLET, $AREA, $ARTICLE, $ASIDE, $AUDIO, $B, $BA
 ```javascript
 HTML`target-element-id`.$DIV.$;
 ```
-An element with \<*TAG-NAME*\> is created and appended to the end of the children of the current element of this *HTML*. The created element is set as the current element of this *HTML*. 
+An element with \<*TAG-NAME*\> is created and added to the end of the children of the current element of this *HTML*. The created element is set as the current element of this *HTML*. 
 ### <u>Return value</u>
 This *HTML*.
 </details>
@@ -66,7 +67,7 @@ abbr, accept, acceptCharset, accesskey, action, align, alink, allow, allowfullsc
 HTML(divElement).$A.href(url).$;
 HTML(divElement).$A.href`http://www.example.com/`.$;
 ```
-If an attribute with *\<attribute-name\>* does not exist in the current element of this *HTML*, an attribute with *\<attribute-name\>* is created. And, the specified value is set to the attribute with *\<attribute-name\>* of the current element of this *HTML*.
+If an attribute with *\<attribute-name\>* does not exist in the current element of this *HTML*, an attribute with *\<attribute-name\>* is created. And, *value* is set to the attribute with *\<attribute-name\>* of the current element of this *HTML*.
 ### <u>Parameters</u>
 <dl>
   <dt>value</dt>
