@@ -5,7 +5,7 @@
 ```javascript
 import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.0.0/html.js"
 ```
-*import* must be calld before *HTML* or *E* is called.
+The `import` must be calld before `HTML()` or `E()` is called.
 </details>
 
 ## HTML(\[*target*\])
@@ -19,15 +19,15 @@ HTML(targetElement)
 HTML`target-element-id`
 HTML()
 ```
-An instance of *HTML* object with a template element as the root element is created. The template element is set as the current element of the *HTML* at first.
+An instance of `HTML` object with a template element as the root element is created. The template element is set as the current element of the instance of `HTML` at first.
 ### <u>Parameters</u>
 <dl>
   <dt>target</dt>
-  <dd>The target element or the ID of the target element to publish. If <i>target</i> is undefined, <i>publish()</i> must not be called.</dd>
+  <dd>The target element or the ID of the target element to publish. If omitted, <code>publish()</code> must not be called.</dd>
 </dl>
 
 ### <u>Return value</u>
-A created instance of *HTML* object.
+A created instance of `HTML` object.
 </details>
 
 ## HTML.prototype.$*\<TAG-NAME\>*
@@ -38,9 +38,15 @@ $A, $ABBR, $ACRONYM, $ADDRESS, $APPLET, $AREA, $ARTICLE, $ASIDE, $AUDIO, $B, $BA
 ```javascript
 HTML`target-element-id`.$DIV.$;
 ```
-An element with \<*TAG-NAME*\> is created and added to the end of the children of the current element of this *HTML*. The created element is set as the current element of this *HTML*. 
+An element with the `<TAG-NAME>` is created and added to the end of the children of the current element of this `HTML`. The created element is set as the current element of this `HTML`. 
+### <u>Parameters</u>
+<dl>
+  <dt>&lt;TAG-NAME&gt;</dt>
+  <dd>The name of the element that is created.</dd>
+</dl>
+
 ### <u>Return value</u>
-This *HTML*.
+This `HTML`.
 </details>
 
 ## HTML.prototype.$
@@ -50,9 +56,9 @@ This *HTML*.
 HTML`target-element-id`.$SPAN.$;
 HTML(spanElement1).$BR.$;
 ```
-The parent of the current element of this *HTML* is set as the current element of this *HTML*. 
+The parent of the current element of this `HTML` is set as the current element of this `HTML`. 
 ### <u>Return value</u>
-This *HTML*.
+This `HTML`.
 </details>
 
 ## HTML.prototype.*\<attribute-name\>*(*value*)
@@ -62,20 +68,22 @@ This *HTML*.
 abbr, accept, acceptCharset, accesskey, action, align, alink, allow, allowfullscreen, alt, archive, as, async, autocapitalize, autocomplete, autofocus, autoplay, axis, Background, bgcolor, Border, cellpadding, cellspacing, char, charoff, charset, checked, cite, class, classid, Clear, code, codebase, codetype, Color, cols, colspan, compact, content, contenteditable, controls, coords, crossorigin, data, datetime, declare, decoding, default, defer, dir, dirname, disabled, download, draggable, enctype, enterkeyhint, face, for, form, formaction, formenctype, formmethod, formnovalidate, formtarget, frame, frameborder, headers, Height, hidden, high, href, hreflang, hspace, httpEquiv, id, imagesizes, imagesrcset, inputmode, integrity, is, ismap, itemid, itemprop, itemref, itemscope, itemtype, kind, label, lang, language, link, list, loading, longdesc, loop, low, marginheight, marginwidth, max, maxlength, media, method, min, minlength, multiple, muted, name, nohref, nomodule, nonce, noresize, noshade, novalidate, nowrap, object, open, optimum, pattern, ping, placeholder, playsinline, poster, preload, profile, prompt, readonly, referrerpolicy, rel, required, rev, reversed, rows, rowspan, rules, sandbox, scheme, scope, scrolling, selected, shape, size, sizes, slot, span, spellcheck, src, srcdoc, srclang, srcset, standby, start, step, style, summary, tabindex, target, text, title, translate, type, usemap, valign, value, valuetype, version, vlink, vspace, Width, wrap  
 *\*1. 'Background', 'Border', 'Clear', 'Color', 'Height' and 'Width' attributes are upper camel case, because styles with the same names exist.*  
 *\*2. Styles with hyphen separated names are implemented in functions with lower camel case names.*  
-*\*3. Custom data attributes (data-\*) are available by 'data_(name, value)' function.*  
+*\*3. Custom data attributes ('data-\*') are available by `data_()`.*  
 ```javascript
 HTML(divElement).$A.href(url).$;
 HTML(divElement).$A.href`http://www.example.com/`.$;
 ```
-If an attribute with *\<attribute-name\>* does not exist in the current element of this *HTML*, an attribute with *\<attribute-name\>* is created. And, *value* is set to the attribute with *\<attribute-name\>* of the current element of this *HTML*.
+If an attribute with the `<attribute-name>` does not exist in the current element of this `HTML`, an attribute with the `<attribute-name>` is created. And, the `value` is assigned to the attribute with the `<attribute-name>` of the current element of this `HTML`.
 ### <u>Parameters</u>
 <dl>
+  <dt>&lt;attribute-name&gt;</dt>
+  <dd>The name of the attribute that the <code>value</code> is assigned to.</dd>
   <dt>value</dt>
-  <dd>The new value set to the attribute with <i>&lt;attribute-name&gt;</i> of the current element of this <i>HTML</i>.</dd>
+  <dd>The value assigned to the attribute with the <code>&lt;attribute-name&gt;</code>.</dd>
 </dl>
 
 ### <u>Return value</u>
-This *HTML*.
+This `HTML`.
 </details>
 
 ## HTML.prototype.data_(*name*, *value*)
