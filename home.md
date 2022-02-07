@@ -42,7 +42,7 @@ An element with the `<TAG-NAME>` is created and added to the end of the children
 ### <u>Parameters</u>
 <dl>
   <dt>&lt;TAG-NAME&gt;</dt>
-  <dd>The name of the element that is created.</dd>
+  <dd>The name that the element is created with. See <b>Function list</b>.</dd>
 </dl>
 
 ### <u>Return value</u>
@@ -77,7 +77,7 @@ If an attribute with the `<attribute-name>` does not exist in the current elemen
 ### <u>Parameters</u>
 <dl>
   <dt>&lt;attribute-name&gt;</dt>
-  <dd>The name of the attribute that the <code>value</code> is assigned to.</dd>
+  <dd>The name of the attribute that the <code>value</code> is assigned to. See <b>Function list</b>.</dd>
   <dt>value</dt>
   <dd>The value assigned to the attribute with the <code>&lt;attribute-name&gt;</code> of the current element of this <code>HTML</code>.</dd>
 </dl>
@@ -99,7 +99,7 @@ If a custom data attribute with the `name` does not exist in the current element
 ### <u>Parameters</u>
 <dl>
   <dt>name</dt>
-  <dd>The name of the custom data attribute that the <code>value</code> is assigned to. If consisting of the multiple words, the name can be separated with hyphens.</dd>
+  <dd>The name of the custom data attribute that the <code>value</code> is assigned to. The name cannot contain uppercase letters. If consisting of the multiple words, the name can be separated by hyphens.</dd>
   <dt>value</dt>
   <dd>The value assigned to the custom data attribute with the <code>&lt;attribute-name&gt;</code> of the current element of this <code>HTML</code>.</dd>
 </dl>
@@ -123,7 +123,7 @@ If a style with the `<style-name>` does not exist in the current element of this
 ### <u>Parameters</u>
 <dl>
   <dt>&lt;style-name&gt;</dt>
-  <dd>The name of the style that the <code>value</code> is assigned to.</dd>
+  <dd>The name of the style that the <code>value</code> is assigned to. See <b>Function list</b>.</dd>
   <dt>value</dt>
   <dd>The value assigned to the style with the <code>&lt;style-name&gt;</code> of the current element of this <code>HTML</code>.</dd>
 </dl>
