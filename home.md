@@ -79,7 +79,7 @@ If an attribute with the `<attribute-name>` does not exist in the current elemen
   <dt>&lt;attribute-name&gt;</dt>
   <dd>The name of the attribute that the <code>value</code> is assigned to.</dd>
   <dt>value</dt>
-  <dd>The value assigned to the attribute with the <code>&lt;attribute-name&gt;</code>.</dd>
+  <dd>The value assigned to the attribute with the <code>&lt;attribute-name&gt;</code> of the current element of this <code>HTML</code>.</dd>
 </dl>
 
 ### <u>Return value</u>
@@ -95,6 +95,17 @@ HTML(document.body).$DIV.data_(name)(value).$;
 HTML(document.body).$DIV.data_`var1`(value).$;
 HTML(document.body).$DIV.data_`var1``value1`.$;
 ```
+If a custom data attribute with the `name` does not exist in the current element of this `HTML`, a custom data attribute with the `name` is created. And, the `value` is assigned to the custom data attribute with the `name` of the current element of this `HTML`.
+### <u>Parameters</u>
+<dl>
+  <dt>name</dt>
+  <dd>The name of the custom data attribute that the <code>value</code> is assigned to. If consisting of the multiple words, the name can be separated with hyphens.</dd>
+  <dt>value</dt>
+  <dd>The value assigned to the custom data attribute with the <code>&lt;attribute-name&gt;</code> of the current element of this <code>HTML</code>.</dd>
+</dl>
+
+### <u>Return value</u>
+This `HTML`.
 </details>
 
 ## HTML.prototype.*\<style-name\>*(*value*)
@@ -108,6 +119,17 @@ azimuth, background, backgroundAttachment, backgroundColor, backgroundImage, bac
 HTML'div-1'.$SPAN.color('red').$;
 HTML'div-1'.$SPAN.color`red`.$;
 ```
+If a style with the `<style-name>` does not exist in the current element of this `HTML`, a style with the `<style-name>` is created. And, the `value` is assigned to the style with the `<style-name>` of the current element of this `HTML`.
+### <u>Parameters</u>
+<dl>
+  <dt>&lt;style-name&gt;</dt>
+  <dd>The name of the style that the <code>value</code> is assigned to.</dd>
+  <dt>value</dt>
+  <dd>The value assigned to the style with the <code>&lt;style-name&gt;</code> of the current element of this <code>HTML</code>.</dd>
+</dl>
+
+### <u>Return value</u>
+This `HTML`.
 </details>
 
 ## HTML.prototype.on.*\<event-type\>*(*listener*, \[*options*\])
