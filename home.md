@@ -56,7 +56,7 @@ This `HTML`.
 HTML`target-element-id`.$SPAN.$;
 HTML(spanElement1).$BR.$;
 ```
-The current element of this `HTML` becomes the parent of the current element of this `HTML`. It is also necessary for tags that do not have the end tag.
+The current element of this `HTML` becomes the parent of the current element of this `HTML`. It is also necessary for tags that have no end tag.
 ### <u>Return value</u>
 This `HTML`.
 </details>
