@@ -73,7 +73,7 @@ abbr, accept, acceptCharset, accesskey, action, align, alink, allow, allowfullsc
 HTML(divElement).$A.href(url).$;
 HTML(divElement).$A.href`http://www.example.com/`.$;
 ```
-If an attribute with the `<attribute-name>` does not exist in the current element of this `HTML`, an attribute with the `<attribute-name>` is created. And, the `value` is assigned to the attribute with the `<attribute-name>` of the current element of this `HTML`.
+The `value` is assigned to the attribute with the `<attribute-name>` of the current element of this `HTML`. If an attribute with the `<attribute-name>` does not exist in the current element of this `HTML`, an attribute with `<attribute-name>` that the `value` is assigned to is created.
 ### <u>Parameters</u>
 <dl>
   <dt>&lt;attribute-name&gt;</dt>
@@ -95,7 +95,7 @@ HTML(document.body).$DIV.data_(name)(value).$;
 HTML(document.body).$DIV.data_`var1`(value).$;
 HTML(document.body).$DIV.data_`var1``value1`.$;
 ```
-If a custom data attribute with the `name` does not exist in the current element of this `HTML`, a custom data attribute with the `name` is created. And, the `value` is assigned to the custom data attribute with the `name` of the current element of this `HTML`.
+The `value` is assigned to the custom data attribute with the `name` of the current element of this `HTML`. If a custom data attribute with the `name` does not exist in the current element of this `HTML`, a custom data attribute with the `name` that the `value` is assigned to is created.
 ### <u>Parameters</u>
 <dl>
   <dt>name</dt>
@@ -119,7 +119,7 @@ azimuth, background, backgroundAttachment, backgroundColor, backgroundImage, bac
 HTML'div-1'.$SPAN.color('red').$;
 HTML'div-1'.$SPAN.color`red`.$;
 ```
-If a style with the `<style-name>` does not exist in the current element of this `HTML`, a style with the `<style-name>` is created. And, the `value` is assigned to the style with the `<style-name>` of the current element of this `HTML`.
+The `value` is assigned to the style with the `<style-name>` of the current element of this `HTML`. If a style with the `<style-name>` does not exist in the current element of this `HTML`, a style with the `<style-name>` that the `value` is assigned to is created.
 ### <u>Parameters</u>
 <dl>
   <dt>&lt;style-name&gt;</dt>
