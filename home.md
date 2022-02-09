@@ -38,7 +38,7 @@ $A, $ABBR, $ACRONYM, $ADDRESS, $APPLET, $AREA, $ARTICLE, $ASIDE, $AUDIO, $B, $BA
 ```javascript
 HTML`target-element-id`.$DIV.$;
 ```
-An element with the `<TAG-NAME>` is created and added to the end of the children of the current element of this `HTML`. The created element is set as the current element of this `HTML`. 
+An element with the `<TAG-NAME>` is created and added to the end of the children of the current element of this `HTML`. The current element of this `HTML` becomes the created element. 
 ### <u>Parameters</u>
 <dl>
   <dt>&lt;TAG-NAME&gt;</dt>
@@ -56,7 +56,7 @@ This `HTML`.
 HTML`target-element-id`.$SPAN.$;
 HTML(spanElement1).$BR.$;
 ```
-The parent of the current element of this `HTML` is set as the current element of this `HTML`. 
+The current element of this `HTML` becomes the parent of the current element of this `HTML`. It is also necessary for tags that do not have the end tag.
 ### <u>Return value</u>
 This `HTML`.
 </details>
@@ -141,6 +141,19 @@ on.abort,  on.afterprint,  on.afterscriptexecute,  on.animationcancel,  on.anima
 HTML'sectionA'.$DIV.on.click(handler).$;
 HTML'sectionA'.$DIV.on.click(handler, false).$;
 ```
+The `listener` is added to the event listeners for the `<event-type>` on the current element of this `HTML`.
+### <u>Parameters</u>
+<dl>
+  <dt>&lt;event-type&gt;</dt>
+  <dd>The event type that the <code>listener</code> is added to the event listeners for. See <b>Function list</b>.</dd>
+  <dt>listener</dt>
+  <dd>The function or the <code>EventListener</code> object that is added to the event listeners for the <code>&lt;event-type&gt;</code> on the current element of this <code>HTML</code>.</dd>
+  <dt>options</dt>
+  <dd>Same as <code>options</code> or <code>useCapture</code> of <code>EventTarget.addEventListener()</code></dd>
+</dl>
+
+### <u>Return value</u>
+This `HTML`.
 </details>
 
 ## HTML.prototype.on.publish(*listener*, \[*options*\])
@@ -150,6 +163,17 @@ HTML'sectionA'.$DIV.on.click(handler, false).$;
 HTML'sectionA'.$DIV.on.publish(handler).$;
 HTML'sectionA'.$DIV.on.publish(handler, false).$;
 ```
+The `listener` is added to the event listeners for the event type `'publish'` on the current element of this `HTML`. The event type `'publish'` is triggered by `publish()`. 
+### <u>Parameters</u>
+<dl>
+  <dt>listener</dt>
+  <dd>The function or the <code>EventListener</code> object that is added to the event listeners for the event type <code>'publish'</code> on the current element of this <code>HTML</code>.</dd>
+  <dt>options</dt>
+  <dd>Same as <code>options</code> or <code>useCapture</code> of <code>EventTarget.addEventListener()</code></dd>
+</dl>
+
+### <u>Return value</u>
+This `HTML`.
 </details>
 
 ## HTML.prototype.T(*text*)
