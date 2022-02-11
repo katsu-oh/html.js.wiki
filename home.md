@@ -149,7 +149,7 @@ The `listener` is added to the event listeners for the `<event-type>` on the cur
   <dt>listener</dt>
   <dd>The function or the <code>EventListener</code> object that is added to the event listeners for the <code>&lt;event-type&gt;</code> on the current element of this <code>HTML</code>.</dd>
   <dt>options</dt>
-  <dd>Same as <code>options</code> or <code>useCapture</code> of <code>EventTarget.addEventListener()</code></dd>
+  <dd>Same as <code>options</code> or <code>useCapture</code> of <code>EventTarget.addEventListener().</code></dd>
 </dl>
 
 ### <u>Return value</u>
@@ -163,13 +163,13 @@ This `HTML`.
 HTML'sectionA'.$DIV.on.publish(handler).$;
 HTML'sectionA'.$DIV.on.publish(handler, false).$;
 ```
-The `listener` is added to the event listeners for the event type `'publish'` on the current element of this `HTML`. The event type `'publish'` is triggered by `publish()`. 
+The `listener` is added to the event listeners for the event type `'publish'` on the current element of this `HTML`. The event type `'publish'` is triggered by `publish()`.
 ### <u>Parameters</u>
 <dl>
   <dt>listener</dt>
   <dd>The function or the <code>EventListener</code> object that is added to the event listeners for the event type <code>'publish'</code> on the current element of this <code>HTML</code>.</dd>
   <dt>options</dt>
-  <dd>Same as <code>options</code> or <code>useCapture</code> of <code>EventTarget.addEventListener()</code></dd>
+  <dd>Same as <code>options</code> or <code>useCapture</code> of <code>EventTarget.addEventListener().</code></dd>
 </dl>
 
 ### <u>Return value</u>
@@ -183,6 +183,15 @@ This `HTML`.
 HTML(container).$SPAN.color`red`.T(message).$;
 HTML(container).$SPAN.color`red`.T`This is a red message.`.$;
 ```
+The `text` is added to the end of the contents of the current element of this `HTML`. The `text` can contain HTML special characters, they are escaped in this method.
+### <u>Parameters</u>
+<dl>
+  <dt>text</dt>
+  <dd>The text content that is added to the end of the content of the current element of this <code>HTML</code>.</dd>
+</dl>
+
+### <u>Return value</u>
+This `HTML`.
 </details>
 
 ## HTML.prototype.HTML(*html*)
@@ -192,6 +201,15 @@ HTML(container).$SPAN.color`red`.T`This is a red message.`.$;
 HTML(container).$DIV.HTML`&nbsp;`.$;
 HTML(container).$DIV.HTML(HTML().$SPAN.T`text`.$).$;
 ```
+The `html` is added to the end of the contents of the current element of this `HTML`. The `html` is the other `HTML` or a text that contains the HTML code.
+### <u>Parameters</u>
+<dl>
+  <dt>html</dt>
+  <dd>The other <code>HTML</code> or a text that contains the HTML code that is added to the end of the contents of the current element of this <code>HTML</code>.</dd>
+</dl>
+
+### <u>Return value</u>
+This `HTML`.
 </details>
 
 ## HTML.prototype.publish(\[*removeTarget*\])
