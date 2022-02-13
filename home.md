@@ -1,4 +1,7 @@
 # - Programmer's Reference -
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+
 ## import
 <details><summary>details...</summary>
 
@@ -7,6 +10,8 @@ import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.0.0/html.j
 ```
 The `import` must be calld before `HTML()` or `E()` is called.
 </details>
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## HTML(\[*target*\])
 <details><summary>details...</summary>
@@ -30,6 +35,8 @@ An instance of `HTML` object with a template element as the root element is crea
 A created instance of `HTML` object.
 </details>
 
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+
 ## HTML.prototype.$*\<TAG-NAME\>*
 <details><summary>details...</summary>
 
@@ -49,6 +56,8 @@ An element with the `<TAG-NAME>` is created and added to the end of the children
 This `HTML`.
 </details>
 
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+
 ## HTML.prototype.$
 <details><summary>details...</summary>
 
@@ -60,6 +69,8 @@ The parent of current element of this `HTML` is set as the the current element o
 ### <u>Return value</u>
 This `HTML`.
 </details>
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## HTML.prototype.*\<attribute-name\>*(*value*)
 <details><summary>details...</summary>
@@ -73,7 +84,7 @@ abbr, accept, acceptCharset, accesskey, action, align, alink, allow, allowfullsc
 HTML(divElement).$A.href(url).$;
 HTML(divElement).$A.href`http://www.example.com/`.$;
 ```
-The `value` is assigned to the attribute with the `<attribute-name>` of the current element of this `HTML`. If an attribute with the `<attribute-name>` does not exist in the current element of this `HTML`, an attribute with `<attribute-name>` that the `value` is assigned to is created.
+The `value` is assigned to the attribute with the `<attribute-name>` of the current element of this `HTML`.
 ### <u>Parameters</u>
 <dl>
   <dt>&lt;attribute-name&gt;</dt>
@@ -86,20 +97,23 @@ The `value` is assigned to the attribute with the `<attribute-name>` of the curr
 This `HTML`.
 </details>
 
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+
 ## HTML.prototype.data_(*name*, *value*)
 <details><summary>details...</summary>
 
 ```javascript
 HTML(document.body).$DIV.data_(name, value).$;
 HTML(document.body).$DIV.data_(name)(value).$;
-HTML(document.body).$DIV.data_`var1`(value).$;
-HTML(document.body).$DIV.data_`var1``value1`.$;
+HTML(document.body).$DIV.data_(name)`value1`.$;
+HTML(document.body).$DIV.data_`name1`(value).$;
+HTML(document.body).$DIV.data_`name1``value1`.$;
 ```
-The `value` is assigned to the custom data attribute with the `name` of the current element of this `HTML`. If a custom data attribute with the `name` does not exist in the current element of this `HTML`, a custom data attribute with the `name` that the `value` is assigned to is created.
+The `value` is assigned to the custom data attribute with the `name` of the current element of this `HTML`.
 ### <u>Parameters</u>
 <dl>
   <dt>name</dt>
-  <dd>The name of the custom data attribute that the <code>value</code> is assigned to. The name cannot contain uppercase letters. If consisting of the multiple words, the name can be separated by hyphens.</dd>
+  <dd>The name of the custom data attribute that the <code>value</code> is assigned to. The name cannot contain uppercase letters. If consisting of multiple words, the name can be separated by hyphens.</dd>
   <dt>value</dt>
   <dd>The value assigned to the custom data attribute with the <code>&lt;attribute-name&gt;</code> of the current element of this <code>HTML</code>.</dd>
 </dl>
@@ -107,6 +121,8 @@ The `value` is assigned to the custom data attribute with the `name` of the curr
 ### <u>Return value</u>
 This `HTML`.
 </details>
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## HTML.prototype.*\<style-name\>*(*value*)
 <details><summary>details...</summary>
@@ -119,7 +135,7 @@ azimuth, background, backgroundAttachment, backgroundColor, backgroundImage, bac
 HTML'div-1'.$SPAN.color('red').$;
 HTML'div-1'.$SPAN.color`red`.$;
 ```
-The `value` is assigned to the style with the `<style-name>` of the current element of this `HTML`. If a style with the `<style-name>` does not exist in the current element of this `HTML`, a style with the `<style-name>` that the `value` is assigned to is created.
+The `value` is assigned to the style with the `<style-name>` of the current element of this `HTML`.
 ### <u>Parameters</u>
 <dl>
   <dt>&lt;style-name&gt;</dt>
@@ -131,6 +147,8 @@ The `value` is assigned to the style with the `<style-name>` of the current elem
 ### <u>Return value</u>
 This `HTML`.
 </details>
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## HTML.prototype.on.*\<event-type\>*(*listener*, \[*options*\])
 <details><summary>details...</summary>
@@ -149,12 +167,14 @@ The `listener` is added to the event listeners for the `<event-type>` on the cur
   <dt>listener</dt>
   <dd>The function or the <code>EventListener</code> object that is added to the event listeners for the <code>&lt;event-type&gt;</code> on the current element of this <code>HTML</code>.</dd>
   <dt>options</dt>
-  <dd>Same as <code>options</code> or <code>useCapture</code> of <code>EventTarget.addEventListener().</code></dd>
+  <dd>Same as <code>options</code> or <code>useCapture</code> of <code>EventTarget.addEventListener()</code>.</dd>
 </dl>
 
 ### <u>Return value</u>
 This `HTML`.
 </details>
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## HTML.prototype.on.publish(*listener*, \[*options*\])
 <details><summary>details...</summary>
@@ -163,18 +183,20 @@ This `HTML`.
 HTML'sectionA'.$DIV.on.publish(handler).$;
 HTML'sectionA'.$DIV.on.publish(handler, false).$;
 ```
-The `listener` is added to the event listeners for the event type `'publish'` on the current element of this `HTML`. The event type `'publish'` is triggered by `publish()`.
+The `listener` is added to the event listeners for the event type `'publish'` on the current element of this `HTML`. Event listeners for the event type `'publish'` are triggered by calling `publish()`.
 ### <u>Parameters</u>
 <dl>
   <dt>listener</dt>
   <dd>The function or the <code>EventListener</code> object that is added to the event listeners for the event type <code>'publish'</code> on the current element of this <code>HTML</code>.</dd>
   <dt>options</dt>
-  <dd>Same as <code>options</code> or <code>useCapture</code> of <code>EventTarget.addEventListener().</code></dd>
+  <dd>Same as <code>options</code> or <code>useCapture</code> of <code>EventTarget.addEventListener()</code>.</dd>
 </dl>
 
 ### <u>Return value</u>
 This `HTML`.
 </details>
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## HTML.prototype.T(*text*)
 <details><summary>details...</summary>
@@ -194,6 +216,8 @@ The `text` is added to the end of the contents of the current element of this `H
 This `HTML`.
 </details>
 
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+
 ## HTML.prototype.HTML(*html*)
 <details><summary>details...</summary>
 
@@ -212,6 +236,8 @@ The `html` is added to the end of the contents of the current element of this `H
 This `HTML`.
 </details>
 
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+
 ## HTML.prototype.publish(\[*removeTarget*\])
 <details><summary>details...</summary>
 
@@ -229,6 +255,8 @@ const html = HTML().$SPAN.T`text`.$.toString();
 alert(HTML().$SPAN.T`text`.$);
 ```
 </details>
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## E(*id*)
 <details><summary>details...</summary>
