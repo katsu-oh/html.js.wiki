@@ -225,11 +225,11 @@ This `HTML`.
 HTML(container).$DIV.HTML`&nbsp;`.$;
 HTML(container).$DIV.HTML(HTML().$SPAN.T`text`.$).$;
 ```
-The `html` is added to the end of the contents of the current element of this `HTML`. The `html` is the other `HTML` or a text that contains the HTML code.
+The `html` is added to the end of the contents of the current element of this `HTML`. The `html` is the other `HTML` or a string that contains the HTML code.
 ### <u>Parameters</u>
 <dl>
   <dt>html</dt>
-  <dd>The other <code>HTML</code> or a text that contains the HTML code that is added to the end of the contents of the current element of this <code>HTML</code>.</dd>
+  <dd>The other <code>HTML</code> or a string that contains the HTML code that is added to the end of the contents of the current element of this <code>HTML</code>.</dd>
 </dl>
 
 ### <u>Return value</u>
@@ -245,7 +245,15 @@ This `HTML`.
 HTML'target-id'.$SPAN.T`text`.$.publish();
 HTML'target-id'.$SPAN.T`text`.$.publish(true);
 ```
+The target element that is specified in `HTML()` or the contents of the target element are replaced with the contents of the root element of this `HTML`. The event listeners for the event type `'public'` on the added elements are called after being replaced. 
+### <u>Parameters</u>
+<dl>
+  <dt>removeTarget</dt>
+  <dd>If <code>true</code>, the contents of the root element are added where the target element is, the target element is removed, else the contents of the root element are added as the contents of target element, the contents of the target element are removed.</dd>
+</dl>
 </details>
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## HTML.prototype.toString()
 <details><summary>details...</summary>
@@ -254,6 +262,9 @@ HTML'target-id'.$SPAN.T`text`.$.publish(true);
 const html = HTML().$SPAN.T`text`.$.toString();
 alert(HTML().$SPAN.T`text`.$);
 ```
+The HTML code of the contents of the root element of this `HTML` is retrieved as a string.
+### <u>Return value</u>
+A string that contains the HTML code of the contents of the root element of this `HTML`.
 </details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -264,4 +275,13 @@ alert(HTML().$SPAN.T`text`.$);
 ```javascript
 E`div-target`.style.visibility = "hidden";
 ```
+The element that the `id` is assigned to is searched for in the document.
+### <u>Parameters</u>
+<dl>
+  <dt>id</dt>
+  <dd>The ID that the element that is searched for has.</dd>
+</dl>
+
+### <u>Return value</u>
+The element that has the `id`. `null` if no element has the `id`.
 </details>
