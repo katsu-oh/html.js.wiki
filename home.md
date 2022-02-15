@@ -283,5 +283,5 @@ The element that the `id` is assigned to is searched for in the document.
 </dl>
 
 ### <u>Return value</u>
-The element that has the `id`. `null` if no element has the `id`.
+The element that has the `id`, or `null` if no element has the `id`.
 </details>
