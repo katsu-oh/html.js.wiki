@@ -150,7 +150,7 @@ This `HTML`.
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
-## HTML.prototype.on.*\<event-type\>*(*listener*, \[*options*\])
+## HTML.prototype.on.*\<event-type\>*(*listener*\[, *options*\])
 <details><summary>details...</summary>
 
 >**Function list:**  
@@ -176,7 +176,7 @@ This `HTML`.
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
-## HTML.prototype.on.publish(*listener*, \[*options*\])
+## HTML.prototype.on.publish(*listener*\[, *options*\])
 <details><summary>details...</summary>
 
 ```javascript
