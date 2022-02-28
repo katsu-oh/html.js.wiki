@@ -269,6 +269,86 @@ A string that contains the HTML code of the contents of the root element of this
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
+## HTML.prototype.defineTag(name)
+<details><summary>details...</summary>
+
+```javascript
+HTML.prototype.defineTag("NEWTAG");
+delete HTML.prototype.$NEWTAG;
+const h = HTML();
+h.defineTag("NEWTAG");
+delete h.$NEWTAG;
+```
+A function is defined for the tag with the `name` in future HTML, SVG, and so on.
+### <u>Parameters</u>
+<dl>
+  <dt>name</dt>
+  <dd>The name of the tag that the function is defined for.</dd>
+</dl>
+</details>
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+
+## HTML.prototype.defineAttribute(name)
+<details><summary>details...</summary>
+
+```javascript
+HTML.prototype.defineAttribute("new-attribute");
+delete HTML.prototype.newAttribute;
+const h = HTML();
+h.defineAttribute("new-attribute");
+delete h.newAttribute;
+```
+A function is defined for the attribute with the `name` in future HTML, SVG, and so on.
+### <u>Parameters</u>
+<dl>
+  <dt>name</dt>
+  <dd>The name of the attribute that the function is defined for.</dd>
+</dl>
+</details>
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+
+## HTML.prototype.defineStyle(name)
+<details><summary>details...</summary>
+
+```javascript
+HTML.prototype.defineStyle("new-style");
+delete HTML.prototype.newStyle;
+const h = HTML();
+h.defineStyle("new-style");
+delete h.newStyle;
+```
+A function is defined for the style with the `name` in future HTML, SVG, and so on.
+### <u>Parameters</u>
+<dl>
+  <dt>name</dt>
+  <dd>The name of the style that the function is defined for.</dd>
+</dl>
+</details>
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+
+## HTML.prototype.defineEvent(type)
+<details><summary>details...</summary>
+
+```javascript
+HTML.prototype.defineEvent("newevent");
+delete HTML.prototype.on.newevent;
+const h = HTML();
+h.defineEvent("newevent");
+delete h.on.newevent;
+```
+A function is defined for the event with the `type` in future HTML, SVG, and so on.
+### <u>Parameters</u>
+<dl>
+  <dt>type</dt>
+  <dd>The type of the event that the function is defined for.</dd>
+</dl>
+</details>
+
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+
 ## E(*id*)
 <details><summary>details...</summary>
 
