@@ -6,7 +6,7 @@
 <details><summary>details...</summary>
 
 ```javascript
-import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.0.0/html.js"
+import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.1.0/html.js"
 ```
 The `import` must be calld before `HTML()` or `E()` is called.
 </details>
