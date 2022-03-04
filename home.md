@@ -115,7 +115,7 @@ The `value` is assigned to the custom data attribute with the `name` of the curr
   <dt>name</dt>
   <dd>The name of the custom data attribute that the <code>value</code> is assigned to. The name cannot contain uppercase letters. If consisting of multiple words, the name can be separated by hyphens.</dd>
   <dt>value</dt>
-  <dd>The value assigned to the custom data attribute with the <code>&lt;attribute-name&gt;</code> of the current element of this <code>HTML</code>.</dd>
+  <dd>The value assigned to the custom data attribute with the <code>name</code> of the current element of this <code>HTML</code>.</dd>
 </dl>
 
 ### <u>Return value</u>
