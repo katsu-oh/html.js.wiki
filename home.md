@@ -84,7 +84,7 @@ abbr, accept, acceptCharset, accesskey, action, align, alink, allow, allowfullsc
 HTML(divElement).$A.href(url).$;
 HTML(divElement).$A.href`http://www.example.com/`.$;
 ```
-The `value` is assigned to the attribute with the `<attribute-name>` of the current element of this `HTML`.
+The `value` is assigned to the attribute with the `<attribute-name>` of the current element of this `HTML`. If the attribute is a boolean attribute, the `value` must be `""` or the attribute name.
 ### <u>Parameters</u>
 <dl>
   <dt>&lt;attribute-name&gt;</dt>
