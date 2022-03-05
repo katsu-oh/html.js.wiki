@@ -90,7 +90,7 @@ The `value` is assigned to the attribute with the `<attribute-name>` of the curr
   <dt>&lt;attribute-name&gt;</dt>
   <dd>The name of the attribute that the <code>value</code> is assigned to. See <b>Function list</b>.</dd>
   <dt>value</dt>
-  <dd>The value assigned to the attribute with the <code>&lt;attribute-name&gt;</code> of the current element of this <code>HTML</code>.</dd>
+  <dd>The value assigned to the attribute with the <code>&lt;attribute-name&gt;</code> of the current element of this <code>HTML</code>. If the attribute is a boolean attribute, <code>""</code> or the attribute name.</dd>
 </dl>
 
 ### <u>Return value</u>
