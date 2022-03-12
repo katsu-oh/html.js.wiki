@@ -1,6 +1,8 @@
 # - Programmer's Reference -
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+<br>
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## import
 <details><summary>details...</summary>
@@ -11,6 +13,8 @@ import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.2.0/html.j
 The `import` must be calld before `HTML()` or `E()` is called.
 </details>
 
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+<br>
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## HTML(\[*target*\])
@@ -35,6 +39,8 @@ An instance of `HTML` object with a template element as the root element is crea
 A created instance of `HTML` object.
 </details>
 
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+<br>
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## HTML.prototype.$*\<TAG-NAME\>*
@@ -237,6 +243,8 @@ This `HTML`.
 </details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+<br>
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## HTML.prototype.publish(\[*removeTarget*\])
 <details><summary>details...</summary>
@@ -285,10 +293,12 @@ The JavaScript code that manipulates an instance of `HTML` object to have the sa
 ### <u>Return value</u>
 A string that contains the JavaScript code that manipulates an instance of `HTML` object to have the same contents as the root element of this `HTML`.
 
-<i>\*1. Line breaks and whitespace characters following line breaks in text contents are ignored.<br></i>
-<i>\*2. Names of functions are computed, therefore functions may not be defined. For example, event attributes are not defined.</i>
+*\*1. Line breaks and whitespace characters following line breaks in text contents are ignored.*  
+*\*2. Names of functions are computed, therefore functions may not be defined. For example, event attributes are not defined.*
 </details>
 
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+<br>
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## HTML.prototype.defineTag(name)
@@ -369,6 +379,8 @@ A function is defined for the event with the `type` in future HTML, SVG, and so 
 </dl>
 </details>
 
+<!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
+<br>
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
 ## E(*id*)
