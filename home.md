@@ -30,7 +30,7 @@ HTML(targetElement)
 HTML`target-element-id`
 HTML()
 ```
-An instance of `HTML` object with a template element as the root element is created. The template element is set as the current element of the instance of `HTML` at first.
+An instance of `HTML` object with a template element as the root element is created. The template element is set as the current element of the instance of `HTML` object at first.
 ### <u>Parameters</u>
 <dl>
   <dt>target</dt>
@@ -164,7 +164,7 @@ This `HTML`.
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
-## HTML.prototype.on.*\<event-type\>*(*listener*\[, *options*\])
+## HTML.prototype.on.*\<event-type\>*(*listener*[, *options*])
 <details><summary>details...</summary>
 
 >**Function list:**  
@@ -191,7 +191,7 @@ This `HTML`.
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
-## HTML.prototype.on.publish(*listener*\[, *options*\])
+## HTML.prototype.on.publish(*listener*[, *options*])
 <details><summary>details...</summary>
 
 ```javascript
@@ -242,11 +242,11 @@ This `HTML`.
 HTML(container).$DIV.HTML`&nbsp;`.$;
 HTML(container).$DIV.HTML(HTML().$SPAN.T`text`.$).$;
 ```
-The `html` is added to the end of the contents of the current element of this `HTML`. The `html` is the other `HTML` or a string that contains the HTML code.
+The `html` is added to the end of the contents of the current element of this `HTML`. The `html` is the other instance of `HTML` object or a string that contains the HTML code. If the `html` is an instance of `HTML` object, the contents of the root element of the `html` are moved, and the `html` will no longer be available.
 ### <u>Parameters</u>
 <dl>
   <dt>html</dt>
-  <dd>The other <code>HTML</code> or a string that contains the HTML code that is added to the end of the contents of the current element of this <code>HTML</code>.</dd>
+  <dd>The other instance of <code>HTML</code> object or a string that contains the HTML code that is added to the end of the contents of the current element of this <code>HTML</code>.</dd>
 </dl>
 
 ### <u>Return value</u>
@@ -258,7 +258,7 @@ This `HTML`.
 <br>
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
-## HTML.prototype.publish(\[*removeTarget*\])
+## HTML.prototype.publish([*removeTarget*])
 <details><summary>details...</summary>
 
 ```javascript
