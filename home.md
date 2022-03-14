@@ -265,7 +265,7 @@ This `HTML`.
 HTML'target-id'.$SPAN.T`text`.$.publish();
 HTML'target-id'.$SPAN.T`text`.$.publish(true);
 ```
-The target element that is specified in `HTML()` or the contents of the target element are replaced with the contents of the root element of this `HTML`. The event listeners for the event type `'public'` on the added elements are called after being replaced. 
+The target element that is specified in `HTML()` or the contents of the target element are replaced with the contents of the root element of this `HTML`. The event listeners for the event type `'public'` on the added elements are called after being replaced. The contents of the root element of this `HTML` are moved, and this `HTML` will no longer be available.
 ### <u>Parameters</u>
 <dl>
   <dt>removeTarget</dt>
