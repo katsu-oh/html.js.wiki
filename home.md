@@ -11,14 +11,15 @@
 import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.2.0/html.js"
 ```
 The `import` must be calld before `HTML()` or `E()` is called.
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 <br>
 <hr>
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
-## HTML(\[*target*\])
+## HTML([*target*])
 <details><summary>details...</summary>
 
 ```javascript
@@ -38,7 +39,8 @@ An instance of `HTML` object with a template element as the root element is crea
 
 ### <u>Return value</u>
 A created instance of `HTML` object.
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 <br>
@@ -61,7 +63,8 @@ An element with the `<TAG-NAME>` is created and added to the end of the children
 
 ### <u>Return value</u>
 This `HTML`.
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -75,7 +78,8 @@ HTML(spanElement1).$BR.$;
 The parent of current element of this `HTML` is set as the the current element of this `HTML`. It is also necessary for tags that have no end tags.
 ### <u>Return value</u>
 This `HTML`.
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -102,7 +106,8 @@ The `value` is assigned to the attribute with the `<attribute-name>` of the curr
 
 ### <u>Return value</u>
 This `HTML`.
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -127,7 +132,8 @@ The `value` is assigned to the custom data attribute with the `name` of the curr
 
 ### <u>Return value</u>
 This `HTML`.
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -153,7 +159,8 @@ The `value` is assigned to the style with the `<style-name>` of the current elem
 
 ### <u>Return value</u>
 This `HTML`.
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -179,7 +186,8 @@ The `listener` is added to the event listeners for the `<event-type>` on the cur
 
 ### <u>Return value</u>
 This `HTML`.
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -201,7 +209,8 @@ The `listener` is added to the event listeners for the event type `'publish'` on
 
 ### <u>Return value</u>
 This `HTML`.
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -221,7 +230,8 @@ The `text` is added to the end of the contents of the current element of this `H
 
 ### <u>Return value</u>
 This `HTML`.
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -241,7 +251,8 @@ The `html` is added to the end of the contents of the current element of this `H
 
 ### <u>Return value</u>
 This `HTML`.
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 <br>
@@ -260,7 +271,7 @@ The target element that is specified in `HTML()` or the contents of the target e
   <dt>removeTarget</dt>
   <dd>If <code>true</code>, the contents of the root element are added where the target element is, the target element is removed, else the contents of the root element are added as the contents of target element, the contents of the target element are removed.</dd>
 </dl>
-</details>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -274,7 +285,8 @@ alert(HTML().$SPAN.T`text`.$);
 The HTML code of the contents of the root element of this `HTML` is retrieved as a string.
 ### <u>Return value</u>
 A string that contains the HTML code of the contents of the root element of this `HTML`.
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -296,7 +308,8 @@ A string that contains the JavaScript code that manipulates an instance of `HTML
 
 *\*1. Line breaks and whitespace characters following line breaks in text contents are ignored.*  
 *\*2. Names of functions are computed, therefore functions may not be defined. For example, event attributes are not defined.*
-</details>
+<br>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 <br>
@@ -318,7 +331,7 @@ A function is defined for the tag with the `name` in future HTML, SVG, and so on
   <dt>name</dt>
   <dd>The name of the tag that the function is defined for.</dd>
 </dl>
-</details>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -338,7 +351,7 @@ A function is defined for the attribute with the `name` in future HTML, SVG, and
   <dt>name</dt>
   <dd>The name of the attribute that the function is defined for.</dd>
 </dl>
-</details>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -358,7 +371,7 @@ A function is defined for the style with the `name` in future HTML, SVG, and so 
   <dt>name</dt>
   <dd>The name of the style that the function is defined for.</dd>
 </dl>
-</details>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
@@ -378,7 +391,7 @@ A function is defined for the event with the `type` in future HTML, SVG, and so 
   <dt>type</dt>
   <dd>The type of the event that the function is defined for.</dd>
 </dl>
-</details>
+<br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 <br>
@@ -400,4 +413,5 @@ The element that the `id` is assigned to is searched for in the document.
 
 ### <u>Return value</u>
 The element that has the `id`, or `null` if no element has the `id`.
-</details>
+<br>
+<br></details>
