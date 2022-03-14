@@ -34,7 +34,7 @@ An instance of `HTML` object with a template element as the root element is crea
 ### <u>Parameters</u>
 <dl>
   <dt>target</dt>
-  <dd>The target element or the ID of the target element to publish. If omitted, <code>publish()</code> must not be called.</dd>
+  <dd>The target element or the ID of the target element to publish. If omitted, <code>HTML.prototype.publish()</code> must not be called.</dd>
 </dl>
 
 ### <u>Return value</u>
@@ -198,7 +198,7 @@ This `HTML`.
 HTML'sectionA'.$DIV.on.publish(handler).$;
 HTML'sectionA'.$DIV.on.publish(handler, false).$;
 ```
-The `listener` is added to the event listeners for the event type `'publish'` on the current element of this `HTML`. Event listeners for the event type `'publish'` are triggered by calling `publish()`.
+The `listener` is added to the event listeners for the event type `'publish'` on the current element of this `HTML`. Event listeners for the event type `'publish'` are triggered by calling `HTML.prototype.publish()`.
 ### <u>Parameters</u>
 <dl>
   <dt>listener</dt>
