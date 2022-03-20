@@ -221,7 +221,7 @@ This `HTML`.
 HTML(container).$SPAN.color`red`.T(message).$;
 HTML(container).$SPAN.color`red`.T`This is a red message.`.$;
 ```
-The `text` is added to the end of the contents of the current element of this `HTML`. The `text` can contain HTML special characters, they are escaped in this method.
+The `text` is added to the end of the contents of the current element of this `HTML`. The `text` can contain HTML special characters, they appear as escapes in HTML codes.
 ### <u>Parameters</u>
 <dl>
   <dt>text</dt>
