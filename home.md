@@ -7,8 +7,11 @@
 ## import
 <details><summary>details...</summary>
 
-```javascript
-import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.3.1/html.min.js"
+```html
+<script type="module">
+  import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.3.1/html.min.js"
+  HTML(document.body).$P.T`Welcome to html.js!`.$.publish();
+</script>
 ```
 The `import` must be calld before `HTML()` or `E()` is called.
 <br>
