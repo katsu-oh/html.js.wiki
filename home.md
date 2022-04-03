@@ -318,7 +318,7 @@ A string that contains the JavaScript code that manipulates an instance of `HTML
 <br>
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
-## HTML.prototype.defineTag(name)
+## HTML.prototype.defineTag(*name*)
 <details><summary>details...</summary>
 
 ```javascript
@@ -338,7 +338,7 @@ A function is defined for the tag with the `name` in future HTML, SVG, and so on
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
-## HTML.prototype.defineAttribute(name)
+## HTML.prototype.defineAttribute(*name*)
 <details><summary>details...</summary>
 
 ```javascript
@@ -358,7 +358,7 @@ A function is defined for the attribute with the `name` in future HTML, SVG, and
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
-## HTML.prototype.defineStyle(name)
+## HTML.prototype.defineStyle(*name*)
 <details><summary>details...</summary>
 
 ```javascript
@@ -378,7 +378,7 @@ A function is defined for the style with the `name` in future HTML, SVG, and so 
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
-## HTML.prototype.defineEvent(type)
+## HTML.prototype.defineEvent(*type*)
 <details><summary>details...</summary>
 
 ```javascript
