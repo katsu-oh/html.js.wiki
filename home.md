@@ -310,7 +310,7 @@ The JavaScript code that manipulates an instance of `HTML` object to have the sa
 A string that contains the JavaScript code that manipulates an instance of `HTML` object to have the same contents as the root element of this `HTML`.
 
 *\*1. Line breaks and whitespace characters following line breaks in text contents are ignored.*  
-*\*2. Names of functions are computed, therefore functions may not be defined. For example, event attributes are not defined.*
+*\*2. Names of functions are computed, therefore functions may not be defined.*
 <br>
 <br></details>
 
