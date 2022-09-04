@@ -13,7 +13,7 @@
   HTML(document.body). $P. T`Welcome to html.js!`. $. publish();
 </script>
 ```
-The `import` must be calld before `HTML()` or `E()` is called.
+The `import` must be called before `HTML()` or `E()` is called.
 <br>
 <br></details>
 
