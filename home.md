@@ -272,7 +272,7 @@ The target element that is specified in `HTML()` or the contents of the target e
 ### <u>Parameters</u>
 <dl>
   <dt>removeTarget</dt>
-  <dd>If <code>true</code>, the contents of the root element are added where the target element is, the target element is removed, else the contents of the root element are added as the contents of target element, the previous contents of the target element are removed.</dd>
+  <dd>If <code>true</code>, the contents of the root element are added where the target element is, the target element is removed, else the contents of the root element are added as the contents of the target element, the previous contents of the target element are removed.</dd>
 </dl>
 <br></details>
 
