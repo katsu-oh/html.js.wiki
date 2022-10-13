@@ -9,7 +9,7 @@
 
 ```html
 <script type="module">
-  import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.4.2/html.min.js";
+  import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@1.5.0/html.min.js";
   HTML(document.body). $P. T`Welcome to html.js!`. $. publish();
 </script>
 ```
