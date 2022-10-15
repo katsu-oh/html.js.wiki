@@ -68,7 +68,7 @@ An element with the `<TAG-NAME>` is created and added to the end of the children
 This `HTML`.
 
 ### <u>Exceptions</u>
-**ReferenceError**: <code>&lt;TAG-NAME&gt;</code> is not defined.<br>
+**ReferenceError**: <code>$&lt;TAG-NAME&gt;</code> is not defined.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
