@@ -66,7 +66,9 @@ An element with the `<TAG-NAME>` is created and added to the end of the children
 
 ### <u>Return value</u>
 This `HTML`.
-<br>
+
+### <u>Exceptions</u>
+**ReferenceError**: <code>&lt;TAG-NAME&gt;</code> is not defined.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -81,7 +83,9 @@ HTML(spanElement1).$BR.$;
 The parent of the current element of this `HTML` is set as the current element of this `HTML`. It is also necessary for tags that have no end tags.
 ### <u>Return value</u>
 This `HTML`.
-<br>
+
+### <u>Exceptions</u>
+**SyntaxError**: <code>$</code> is unexpected.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -109,7 +113,9 @@ The `value` is assigned to the attribute with the `<attribute-name>` of the curr
 
 ### <u>Return value</u>
 This `HTML`.
-<br>
+
+### <u>Exceptions</u>
+**ReferenceError**: <code>&lt;attribute-name&gt;</code> is not defined.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -162,7 +168,9 @@ The `value` is assigned to the style with the `<style-name>` of the current elem
 
 ### <u>Return value</u>
 This `HTML`.
-<br>
+
+### <u>Exceptions</u>
+**ReferenceError**: <code>&lt;style-name&gt;</code> is not defined.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -189,7 +197,9 @@ The `listener` is added to the event listeners for the `<event-type>` on the cur
 
 ### <u>Return value</u>
 This `HTML`.
-<br>
+
+### <u>Exceptions</u>
+**ReferenceError**: <code>&lt;event-type&gt;</code> is not defined.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -254,7 +264,9 @@ The `html` is added to the end of the contents of the current element of this `H
 
 ### <u>Return value</u>
 This `HTML`.
-<br>
+
+### <u>Exceptions</u>
+**SyntaxError**: <code>$</code> is missing.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -273,7 +285,9 @@ The target element that is specified in `HTML()` or the contents of the target e
 <dl>
   <dt>removeTarget</dt>
   <dd>If <code>true</code>, the contents of the root element are added where the target element is, the target element is removed, else the contents of the root element are added as the contents of the target element, the previous contents of the target element are removed.</dd>
-</dl>
+
+### <u>Exceptions</u>
+**SyntaxError**: <code>$</code> is missing.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
