@@ -340,7 +340,7 @@ const h = HTML();
 h.defineTag("NEW-TAG");
 delete h.$NEW_TAG;
 ```
-A function is defined for the tag with the `name` in future HTML or custom elements. The function is named in snake case if the name contains a hyphen.
+A function is defined for the tag with the `name` in future HTML or custom elements. The function is named in snake case if the `name` contains a hyphen.
 ### <u>Parameters</u>
 <dl>
   <dt>name</dt>
@@ -360,7 +360,7 @@ const h = HTML();
 h.defineAttribute("new-attribute");
 delete h.newAttribute;
 ```
-A function is defined for the attribute with the `name` in future HTML. The function is named in camel case if the name contains a hyphen.
+A function is defined for the attribute with the `name` in future HTML. The function is named in camel case if the `name` contains a hyphen.
 ### <u>Parameters</u>
 <dl>
   <dt>name</dt>
@@ -380,7 +380,7 @@ const h = HTML();
 h.defineStyle("new-style");
 delete h.newStyle;
 ```
-A function is defined for the style with the `name` in future HTML. The function is named in camel case if the name contains a hyphen.
+A function is defined for the style with the `name` in future HTML. The function is named in camel case if the `name` contains a hyphen.
 ### <u>Parameters</u>
 <dl>
   <dt>name</dt>
@@ -400,7 +400,7 @@ const h = HTML();
 h.defineEvent("new-event");
 delete h.on.newEvent;
 ```
-A function is defined for the event with the `type` in future HTML. The function is named in camel case if the name contains a hyphen.
+A function is defined for the event with the `type` in future HTML. The function is named in camel case if the `name` contains a hyphen.
 ### <u>Parameters</u>
 <dl>
   <dt>type</dt>
