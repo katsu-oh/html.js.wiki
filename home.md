@@ -375,10 +375,10 @@ A function is defined for the attribute with the `name` in future HTML. The func
 
 ```javascript
 HTML.prototype.defineStyle("new-style");
-delete HTML.prototype.newStyle;
+delete HTML.prototype.s.newStyle;
 const h = HTML();
 h.defineStyle("new-style");
-delete h.newStyle;
+delete h.s.newStyle;
 ```
 A function is defined for the style with the `name` in future HTML. The function is named in camel case if the `name` contains a hyphen.
 ### <u>Parameters</u>
