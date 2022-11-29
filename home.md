@@ -41,10 +41,10 @@ An instance of `HTML` object with a template element as the root element is crea
 </dl>
 
 ### <u>Return value</u>
-A created instance of `HTML` object.
+A created instance of `HTML` object.<br>
 
 ### <u>Exceptions</u>
-**TypeError**: <code>&lt;expression&gt;</code> is not a function.<br>
+**TypeError**: <code>HTML()</code> is not a function.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -67,10 +67,11 @@ An element with the `<TAG_NAME>` is created and added to the end of the children
 </dl>
 
 ### <u>Return value</u>
-This `HTML`.
+This `HTML`.<br>
 
 ### <u>Exceptions</u>
 **ReferenceError**: <code>$&lt;TAG_NAME&gt;</code> is not defined.<br>
+**TypeError**: <code>$&lt;TAG_NAME&gt;</code> is not a function.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -84,10 +85,11 @@ HTML(spanElement1).$BR.$;
 ```
 The parent of the current element of this `HTML` is set as the current element of this `HTML`. It is also necessary for tags that have no end tags.
 ### <u>Return value</u>
-This `HTML`.
+This `HTML`.<br>
 
 ### <u>Exceptions</u>
 **SyntaxError**: <code>$</code> is unexpected.<br>
+**TypeError**: <code>$</code> is not a function.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -113,10 +115,11 @@ The `value` is assigned to the attribute with the `<attributeName>` of the curre
 </dl>
 
 ### <u>Return value</u>
-This `HTML`.
+This `HTML`.<br>
 
 ### <u>Exceptions</u>
 **ReferenceError**: <code>&lt;attributeName&gt;</code> is not defined.<br>
+**TypeError**: <code>&lt;attributeName&gt;()</code> is not a function.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -141,7 +144,10 @@ The `value` is assigned to the custom data attribute with the `name` of the curr
 </dl>
 
 ### <u>Return value</u>
-This `HTML`.
+This `HTML`.<br>
+
+### <u>Exceptions</u>
+**TypeError**: <code>data_()</code> / <code>data_()()</code> is not a function.<br>
 <br>
 <br></details>
 
@@ -167,10 +173,11 @@ The `value` is assigned to the style with the `<styleName>` of the current eleme
 </dl>
 
 ### <u>Return value</u>
-This `HTML`.
+This `HTML`.<br>
 
 ### <u>Exceptions</u>
 **ReferenceError**: <code>&lt;styleName&gt;</code> is not defined.<br>
+**TypeError**: <code>&lt;styleName&gt;()</code> is not a function.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -196,10 +203,11 @@ The `listener` is added to the event listeners for the `<eventType>` on the curr
 </dl>
 
 ### <u>Return value</u>
-This `HTML`.
+This `HTML`.<br>
 
 ### <u>Exceptions</u>
 **ReferenceError**: <code>&lt;eventType&gt;</code> is not defined.<br>
+**TypeError**: <code>&lt;eventType&gt;()</code> is not a function.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -221,8 +229,10 @@ The `listener` is added to the event listeners for the event type `'publish'` on
 </dl>
 
 ### <u>Return value</u>
-This `HTML`.
-<br>
+This `HTML`.<br>
+
+### <u>Exceptions</u>
+**TypeError**: <code>publish()</code> is not a function.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -242,8 +252,10 @@ The `text` is added to the end of the contents of the current element of this `H
 </dl>
 
 ### <u>Return value</u>
-This `HTML`.
-<br>
+This `HTML`.<br>
+
+### <u>Exceptions</u>
+**TypeError**: <code>T()</code> is not a function.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -263,10 +275,11 @@ The `html` is added to the end of the contents of the current element of this `H
 </dl>
 
 ### <u>Return value</u>
-This `HTML`.
+This `HTML`.<br>
 
 ### <u>Exceptions</u>
 **SyntaxError**: <code>$</code> is missing.<br>
+**TypeError**: <code>HTML()</code> is not a function.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -301,8 +314,7 @@ alert(HTML().$SPAN.T`text`.$);
 ```
 The HTML code of the contents of the current element of this `HTML` is retrieved as a string.
 ### <u>Return value</u>
-A string that contains the HTML code of the contents of the current element of this `HTML`.
-<br>
+A string that contains the HTML code of the contents of the current element of this `HTML`.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -321,11 +333,10 @@ const js = HTML().HTML
 ```
 The JavaScript code that manipulates an instance of `HTML` object to have the same contents as the current element of this `HTML` is retrieved as a string.
 ### <u>Return value</u>
-A string that contains the JavaScript code that manipulates an instance of `HTML` object to have the same contents as the current element of this `HTML`.
+A string that contains the JavaScript code that manipulates an instance of `HTML` object to have the same contents as the current element of this `HTML`.<br>
 
-*\*1. Line breaks and whitespace characters following line breaks in text contents are ignored.*  
-*\*2. Names of functions are computed, therefore functions may not be defined.*
-<br>
+*\*1. Line breaks and whitespace characters following line breaks in text contents are ignored.*  <br>
+*\*2. Names of functions are computed, therefore functions may not be defined.*<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
@@ -402,7 +413,7 @@ const h = HTML();
 h.defineEvent("new-event");
 delete h.on.newEvent;
 ```
-A function is defined for the event with the `type` in future HTML. The function is named in camel case if the `name` contains a hyphen.
+A function is defined for the event with the `type` in future HTML. The function is named in camel case if the `type` contains a hyphen.
 ### <u>Parameters</u>
 <dl>
   <dt>type</dt>
@@ -429,6 +440,5 @@ The element that the `id` is assigned to is searched for in the document.
 </dl>
 
 ### <u>Return value</u>
-The element that has the `id`, or `null` if no element has the `id`.
-<br>
+The element that has the `id`, or `null` if no element has the `id`.<br>
 <br></details>
