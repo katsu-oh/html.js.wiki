@@ -336,7 +336,7 @@ The JavaScript code that manipulates an instance of `HTML` object to have the sa
 A string that contains the JavaScript code that manipulates an instance of `HTML` object to have the same contents as the current element of this `HTML`.<br>
 
 *\*1. Line breaks and whitespace characters following line breaks in text contents are ignored.*  <br>
-*\*2. Names of functions are computed, therefore functions may not be defined.*<br>
+*\*2. Names of functions are computed. Therefore, functions may not be defined.*<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
