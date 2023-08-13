@@ -14,6 +14,91 @@
 
 <br><br>
 
+# \< Normal indentation vs. Dual indentation \>
+<br>
+
+**Normal indentation:**
+
+```javascript
+const h = HTML(document.body);
+h. $H1. T`Times Table`. $;
+h. $TABLE. border`1`. cellspacing`0`;
+  h. $THEAD;
+    h. $TR;
+      h. $TH. T`12*12`. $;
+      for (let col = 2; col <= 12; col++) {
+        h. $TH. T(col). $;
+      }
+    h. $;
+  h. $;
+  h. $TBODY;
+    for (let row = 2; row <= 12; row++) {
+      h. $TR;
+        h. $TH. T(row). $;
+        for (let col = 2; col <= 12; col++) {
+          h. $TD. s.textAlign`center`;
+            if (row == col) {
+              h. s.backgroundColor`whitesmoke`;
+              h. T(row). T`^2`;
+            } else if (row < col) {
+              h. s.color`silver`;
+              h. T(row). T`*`. T(col);
+            } else {
+              h. T(row). T`*`. T(col);
+            }
+            h. T` = `;
+            h. $B. T(row * col). $;
+          h. $;
+        }
+      h. $;
+    }
+  h. $;
+h. $;
+h.publish();
+```
+
+**Dual indentation:**
+
+```javascript
+const h = HTML(document.body);
+h. $H1. T`Times Table`. $;
+h. $TABLE. border`1`. cellspacing`0`;
+h.   $THEAD;
+h.     $TR;
+h.       $TH. T`12*12`. $;
+for (let col = 2; col <= 12; col++) {
+  h.     $TH. T(col). $;
+}
+h.     $;
+h.   $;
+h.   $TBODY;
+for (let row = 2; row <= 12; row++) {
+  h.   $TR;
+  h.     $TH. T(row). $;
+  for (let col = 2; col <= 12; col++) {
+    h.   $TD. s.textAlign`center`;
+    if (row == col) {
+      h.   s.backgroundColor`whitesmoke`;
+      h.   T(row). T`^2`;
+    } else if (row < col) {
+      h.   s.color`silver`;
+      h.   T(row). T`*`. T(col);
+    } else {
+      h.   T(row). T`*`. T(col);
+    }
+    h.     T` = `;
+    h.     $B. T(row * col). $;
+    h.   $;
+  }
+  h.   $;
+}
+h.   $;
+h. $;
+h.publish();
+```
+
+<br><br>
+
 # \< Programmer's Reference \>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
