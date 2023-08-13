@@ -1,4 +1,20 @@
-# \<Programmer's Reference\>
+# \< HTML vs. html.js \>
+<br>
+
+|                   | HTML                             | html.js                                    |
+|-------------------|----------------------------------|--------------------------------------------|
+| Start tag         | ``` <div ... > ```               | ``` $DIV ```                               |
+| End tag           | ``` </div> ```                   | ``` $ ```                                  |
+| Attribute         | ``` class="div-class" ```        | ``` class`div-class` ```                   |
+| Boolean attribute | ``` selected ```                 | ``` selected ``` or ``` selected(true) ``` |
+| Data attribute    | ``` data-number="25-04182" ```   | ``` data_`number``25-04182` ```            |
+| Style             | ``` style="font-size: 18pt;" ``` | ``` s.fontSize`18pt` ```                   |
+| Event             | ``` onclick="doClick()" ```      | ``` on.click(doClick) ```                  |
+| Text              | ``` Hello, world! ```            | ``` T`Hello, world!` ```                   |
+
+<br><br>
+
+# \< Programmer's Reference \>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 <br>
