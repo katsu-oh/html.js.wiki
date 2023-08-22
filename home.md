@@ -1,7 +1,7 @@
 # \< HTML vs. html.js \>
-<br>
+*JavaScript using html.js has a one-to-one correspondence with HTML.*<br>
 
-|                   | HTML                             | html.js                                    |
+|                   | HTML                             | JavaScript (using html.js)                 |
 |-------------------|----------------------------------|--------------------------------------------|
 | Start tag         | ``` <div ... > ```               | ``` $DIV ```                               |
 | End tag           | ``` </div> ```                   | ``` $ ```                                  |
@@ -15,7 +15,7 @@
 <br><br>
 
 # \< Normal indentation vs. Dual indentation \>
-<br>
+*Which code is easier to work out the HTML result in your head?*<br>
 
 **Normal indentation:**
 
