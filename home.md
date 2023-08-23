@@ -1,7 +1,7 @@
 # \< HTML vs. html.js \>
 *JavaScript using html.js has a one-to-one correspondence with HTML.*<br>
 
-|                   | HTML                             | JavaScript (using html.js)                 |
+|                   | HTML                             | JavaScript using html.js                   |
 |-------------------|----------------------------------|--------------------------------------------|
 | Start tag         | ``` <div ... > ```               | ``` $DIV ```                               |
 | End tag           | ``` </div> ```                   | ``` $ ```                                  |
