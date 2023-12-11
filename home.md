@@ -111,7 +111,7 @@ h.publish();
 
 ```html
 <script type="module">
-  import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js/html.min.js";
+  import {HTML, E} from "https://cdn.jsdelivr.net/gh/katsu-oh/html.js@2.1.0/html.min.js";
   HTML(document.body). $P. T`Welcome to html.js!`. $. publish();
 </script>
 ```
