@@ -284,7 +284,7 @@ This `HTML`.<br>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
 
-## HTML.prototype.on.*\<eventType\>*(*listener*[, *options*])
+## HTML.prototype.on.*\<EventType\>*(*listener*[, *options*])
 <details><summary>details...</summary>
 
 >**Function list:**  
@@ -293,13 +293,13 @@ on.abort, on.afterprint, on.afterscriptexecute, on.animationcancel, on.animation
 HTML`sectionA`.$DIV.on.click(handler).$;
 HTML`sectionA`.$DIV.on.click(handler, false).$;
 ```
-The `listener` is added to the event listeners for the `<eventType>` on the current element of this `HTML`.
+The `listener` is added to the event listeners for the `<EventType>` on the current element of this `HTML`.
 ### <u>Parameters</u>
 <dl>
-  <dt>&lt;eventType&gt;</dt>
+  <dt>&lt;EventType&gt;</dt>
   <dd>The event type that the <code>listener</code> is added to the event listeners for. See <b>Function list</b>.</dd>
   <dt>listener</dt>
-  <dd>The function or the <code>EventListener</code> object that is added to the event listeners for the <code>&lt;eventType&gt;</code> on the current element of this <code>HTML</code>.</dd>
+  <dd>The function or the <code>EventListener</code> object that is added to the event listeners for the <code>&lt;EventType&gt;</code> on the current element of this <code>HTML</code>.</dd>
   <dt>options</dt>
   <dd>Same as <code>options</code> or <code>useCapture</code> of <code>EventTarget.addEventListener()</code>.</dd>
 </dl>
@@ -308,8 +308,8 @@ The `listener` is added to the event listeners for the `<eventType>` on the curr
 This `HTML`.<br>
 
 ### <u>Exceptions</u>
-**ReferenceError**: <code>&lt;eventType&gt;</code> is not defined.<br>
-**TypeError**: <code>&lt;eventType&gt;()</code> is not a function.<br>
+**ReferenceError**: <code>&lt;EventType&gt;</code> is not defined.<br>
+**TypeError**: <code>&lt;EventType&gt;()</code> is not a function.<br>
 <br></details>
 
 <!-- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- ---- -->
