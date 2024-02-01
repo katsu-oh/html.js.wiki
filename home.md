@@ -9,7 +9,7 @@
 | Boolean attribute   | ``` selected ```                 | ``` selected ``` or ``` selected(true) ``` |
 | Data attribute      | ``` data-number="25-04182" ```   | ``` data_`number``25-04182` ```            |
 | Style               | ``` style="font-size: 18pt;" ``` | ``` s.fontSize`18pt` ```                   |
-| Event               | ``` onclick="doClick()" ```      | ``` on.click(doClick) ```                  |
+| Event               | ``` onclick="doClick(event)" ``` | ``` on.click(doClick) ```                  |
 | Text                | ``` Hello, world! ```            | ``` T`Hello, world!` ```                   |
 | Character reference | ``` &nbsp; ```                   | ``` T.nbsp ```                             |
 
