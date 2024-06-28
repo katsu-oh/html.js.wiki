@@ -1,17 +1,17 @@
 # \< HTML vs. html.js \>
 *JavaScript using html.js has a one-to-one correspondence with HTML.*<br>
 
-|                     | HTML                             | JavaScript using html.js                   |
-|---------------------|----------------------------------|--------------------------------------------|
-| Start tag           | ``` <div ... > ```               | ``` $DIV ```                               |
-| End tag             | ``` </div> ```                   | ``` $ ```                                  |
-| Attribute           | ``` class="div-class" ```        | ``` class`div-class` ```                   |
-| Boolean attribute   | ``` selected ```                 | ``` selected ``` or ``` selected(true) ``` |
-| Data attribute      | ``` data-number="25-04182" ```   | ``` data_`number``25-04182` ```            |
-| Style               | ``` style="font-size: 18pt;" ``` | ``` s.fontSize`18pt` ```                   |
-| Event               | ``` onclick="doClick(event)" ``` | ``` on.click(doClick) ```                  |
-| Text                | ``` Hello, world! ```            | ``` T`Hello, world!` ```                   |
-| Character reference | ``` &nbsp; ```                   | ``` T.nbsp ```                             |
+|                     | HTML                                | JavaScript using html.js                   |
+|---------------------|-------------------------------------|--------------------------------------------|
+| Start tag           | ``` <div ... > ```                  | ``` $DIV ```                               |
+| End tag             | ``` </div> ```                      | ``` $ ```                                  |
+| Attribute           | ``` class="div-class" ```           | ``` class`div-class` ```                   |
+| Boolean attribute   | ``` selected ```                    | ``` selected ``` or ``` selected(true) ``` |
+| Data attribute      | ``` data-number="25-04182" ```      | ``` data_`number``25-04182` ```            |
+| Style               | ``` style="font-family: serif;" ``` | ``` s.fontFamily`serif` ```                |
+| Event               | ``` onclick="doClick(event)" ```    | ``` on.click(doClick) ```                  |
+| Text                | ``` Hello, world! ```               | ``` T`Hello, world!` ```                   |
+| Character reference | ``` &nbsp; ```                      | ``` T.nbsp ```                             |
 
 <br><br>
 
